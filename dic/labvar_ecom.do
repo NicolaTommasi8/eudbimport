@@ -1,0 +1,6 @@
+cap label var CODE "Label - English"
+cap label var WS "Web sales (via websites, apps or marketplaces)"
+cap label var EDIS "EDI-type sales"
+cap label var WS_EDIS "E-commerce sales (web sales and EDI-type sales)"
+cap label var WS_EDIS_GE1TUR "E-commerce sales of at least 1% turnover"
+cap label var WS_GT1TUR_B2C_GE10WS "Web sales more than 1% of total turnover and B2C web sales more than 10% of the web sales"

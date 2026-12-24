@@ -1,4 +1,5 @@
 cap label var CODE "Label - English"
+cap label var TOTAL "Total"
 cap label var I_IUSE "Frequency of internet access: once a week (including every day)"
 cap label var I_IDAY "Frequency of internet access: daily"
 cap label var H_IPC "Device for internet access: desktop or portable computer"
@@ -1539,3 +1540,7 @@ cap label var E_ENV_ECRS "Enterprises using ICT systems or solutions to reduce t
 cap label var E_ENV_MRES "Enterprises using ICT systems or solutions to reduce the materials used (including consumables) or to enhance the use of recycled materials"
 cap label var E_ENV_ANY "Enterprises using ICT systems or solutions to reduce energy consumption, or to reduce the materials used (including consumables) or to enhance the use of recycled materials"
 cap label var E_ENV_ICTIM "Enterprises monitoring and quantifying the impact of using ICT systems or solutions on energy and/or material consumption"
+cap label var I_IUNUSE "Reason for not using the internet: somebody else did it for me"
+cap label var I_IRGOVACC "Internet use: did not request any official document or make any claim - Because of issues with accessibility for persons with impairments or disabilities (last 12 months)"
+cap label var I_IUAIX_NUETH "Reason for not using generative AI tools: Ethical concerns"
+cap label var UNK "Unknown"

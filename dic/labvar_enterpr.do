@@ -90,5 +90,8 @@ cap label var NINN_PF6 "Enterprises that have no innovation activities but poten
 cap label var NINN_PF7 "Enterprises that have no innovation activities and no potential to innovate (profile VII)"
 cap label var INN_RND "Enterprises with R & D activities (profiles I.A, II.A, III.A, IV.A and V.A)"
 cap label var INN_NRND "Enterprises without R & D activities (profiles I.B, II.B, III.B, IV.B, V.B, VI and VII)"
+cap label var AI_EC_USE "Enterprises that ever considered to use AI technologies"
+cap label var AI_NUSE "Enterprises that dit not use AI technologies"
+cap label var AI_USE "Enterprises that used AI technologies"
 cap label var OTH "Other enterprises"
 cap label var UNK "Unknown"

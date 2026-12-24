@@ -1,6 +1,8 @@
 cap label var CODE "Label - English"
 cap label var TOTAL "Total"
+cap label var _0 "No vehicles"
 cap label var _1 "1 vehicle"
+cap label var GE2 "2 vehicles or more"
 cap label var _2_5 "From 2 to 5 vehicles"
 cap label var _6_9 "From 6 to 9 vehicles"
 cap label var _10_19 "From 10 to 19 vehicles"

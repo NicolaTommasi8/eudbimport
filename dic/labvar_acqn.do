@@ -1,0 +1,7 @@
+cap label var CODE "Label - English"
+cap label var AI_DEV_SAL "AI software/systems developed by employees"
+cap label var AI_DEV_EPROV "AI software/systems developed by external providers"
+cap label var OSAI_USE "Open-source AI software used free of charge or for a fee"
+cap label var CSAI_USE "Closed-source AI software used free of charge or for a fee"
+cap label var OSAI_CSAI_USE "Open-source or closed-source AI software used free of charge or for a fee"
+cap label var AI_MODF_SAL_EPROV "AI software modified by employees and/or external providers"

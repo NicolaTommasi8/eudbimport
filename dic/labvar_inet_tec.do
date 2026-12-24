@@ -23,3 +23,4 @@ cap label var FTTP_DOCSIS3_0 "Fibre to the premises and data over cable service 
 cap label var BB "Broadband"
 cap label var FTTP_DOCSIS3_1 "Fibre to the premises and data over cable service interface specification - version 3.1"
 cap label var VHCN "Very high capacity networks (VHCN)"
+cap label var DSL_BB_FX "Digital subscriber line (DSL) or other fixed broadband connection"

@@ -1,0 +1,6 @@
+cap label var CODE "Label - English"
+cap label var TOTAL "Total"
+cap label var PUB "Public"
+cap label var PUB_NRSTR "Public - unrestricted"
+cap label var PUB_RSTR "Public - restricted (semi-public)"
+cap label var PRV "Private"

@@ -1,0 +1,7 @@
+cap label var CODE "Label - English"
+cap label var TOTAL "Total"
+cap label var VER1 "Version 1"
+cap label var VER2 "Version 2"
+cap label var VER3 "Version 3"
+cap label var VER4 "Version 4"
+cap label var VER5 "Version 5"

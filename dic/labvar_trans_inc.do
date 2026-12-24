@@ -1,0 +1,7 @@
+cap label var CODE "Label - English"
+cap label var D1_UP "1 decile up"
+cap label var GTD1_UP "More than 1 decile up"
+cap label var D1_DN "1 decile down"
+cap label var GTD1_DN "More than 1 decile down"
+cap label var NONE "To no income"
+cap label var NCHG "No change"

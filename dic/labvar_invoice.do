@@ -1,0 +1,6 @@
+cap label var CODE "Label - English"
+cap label var EINV_SAP "E-invoices, suitable for automated processing"
+cap label var EINV_NSAP "E-invoices, not suitable for automated processing"
+cap label var EINV_SAP_ONL "E-invoices, suitable for automated processing - only"
+cap label var EINV_NSAP_PINV_ONL "E-invoices, not suitable for automated processing, and/or paper invoices - only"
+cap label var PINV "Paper invoices"

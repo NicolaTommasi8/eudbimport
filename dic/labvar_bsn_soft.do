@@ -1,0 +1,8 @@
+cap label var CODE "Label - English"
+cap label var CRM "Customer Relationship Management (CRM) software"
+cap label var ERP "Enterprise resource planning (ERP) software package (share information between different functional areas)"
+cap label var BI "Business Intelligence (BI) software"
+cap label var ERP_CRM_SCM "ERP, CRM or supply chain management (share information electronically with suppliers or customers)"
+cap label var ANY "Any business software (any of ERP, CRM, BI)"
+cap label var SCM "Supply chain management (share information electronically with suppliers or customers)"
+cap label var ERP_CRM_BI_SCM "ERP, CRM, BI or supply chain management (share information electronically with suppliers or customers)"

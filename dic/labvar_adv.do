@@ -1,0 +1,7 @@
+cap label var CODE "Label - English"
+cap label var INET "On the internet"
+cap label var INET_KW "On the internet based on the webpages' content or keywords searched by users"
+cap label var INET_LCT "On the internet based on the geolocation of internet users"
+cap label var INET_OTH "On the internet based on any other method of targeted advertising"
+cap label var INET_TRK "On the internet based on the tracking of internet users' past activities or profile"
+cap label var INET_KW_TRK_LCT "On the internet based on the webpages' content, keywords, users' past activities or profile or the geolocation"

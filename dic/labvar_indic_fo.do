@@ -1,6 +1,7 @@
 cap label var CODE "Label - English"
 cap label var FOWL "Forest and other wooded land"
 cap label var FOR "Forest"
+cap label var FOR_SFM "Forest area under sustainable forest management schemes"
 cap label var FAWS "Forest available for wood supply"
 cap label var FNAWS "Forest not available for wood supply"
 cap label var OWL "Other wooded land"

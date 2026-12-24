@@ -1,0 +1,6 @@
+cap label var CODE "Label - English"
+cap label var OWA "Own websites or apps"
+cap label var ECOMMKT "E-commerce marketplaces"
+cap label var OWA_ECOMMKT "Own websites or apps and via an e-commerce marketplace"
+cap label var ECOMMKT_NOWA "E-commerce marketplaces except own websites or apps"
+cap label var ECOMMKT_ONL "E-commerce marketplaces only"

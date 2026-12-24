@@ -25,3 +25,8 @@ cap label var GUID "Career guidance provider (including employment service offic
 cap label var EDUC_TNG "Education or training institution (school, college, centre, university)"
 cap label var MEDIA "Mass media (TV, radio, newspaper, poster)"
 cap label var BOOK "Books"
+cap label var VTNG "Voluntary training or internally available information (e.g. information on the intranet)"
+cap label var CTNG "Compulsory training courses or viewing compulsory material"
+cap label var CTR "Contract (e.g. contract of employment)"
+cap label var ANY "Any source"
+cap label var NONE "None"

@@ -1,0 +1,5 @@
+cap label var CODE "Label - English"
+cap label var EMP_GE1 "At least one person employed"
+cap label var EMP_GE10 "At least 10 persons employed"
+cap label var EMP_GT10_PC "More than 10% of the persons employed"
+cap label var EMP_GT50_PC "More than 50% of the persons employed"

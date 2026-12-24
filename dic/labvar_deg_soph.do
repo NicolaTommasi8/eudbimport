@@ -1,0 +1,6 @@
+cap label var CODE "Label - English"
+cap label var SOPH "Sophisticated"
+cap label var SOPH_INT "Sophisticated or intermediate"
+cap label var BASIC_ONL "Basic only"
+cap label var BASIC_INT "Basic or intermediate"
+cap label var AMOST_INT "At most intermediate"
